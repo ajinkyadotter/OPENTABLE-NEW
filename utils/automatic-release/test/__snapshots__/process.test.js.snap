@@ -1,0 +1,90 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`automatic-release process 1`] = `
+Array [
+  Array [
+    "node",
+    Array [
+      "node_modules/.bin/lerna",
+      "ls",
+      "--json",
+      "--loglevel=silent",
+    ],
+    Object {
+      "cwd": "utils/automatic-release/lib,../../../",
+    },
+  ],
+  Array [
+    "npm",
+    Array [
+      "install",
+      "ottheme-colors",
+    ],
+    Object {
+      "cwd": "utils/automatic-release/lib,./tempNpm",
+    },
+  ],
+  Array [
+    "npm",
+    Array [
+      "install",
+      "otkit-borders",
+    ],
+    Object {
+      "cwd": "utils/automatic-release/lib,./tempNpm",
+    },
+  ],
+  Array [
+    "npm",
+    Array [
+      "install",
+      "otkit-breakpoints",
+    ],
+    Object {
+      "cwd": "utils/automatic-release/lib,./tempNpm",
+    },
+  ],
+  Array [
+    "npm",
+    Array [
+      "install",
+      "otkit-colors",
+    ],
+    Object {
+      "cwd": "utils/automatic-release/lib,./tempNpm",
+    },
+  ],
+  Array [
+    "npm",
+    Array [
+      "install",
+      "otkit-icons",
+    ],
+    Object {
+      "cwd": "utils/automatic-release/lib,./tempNpm",
+    },
+  ],
+  Array [
+    "git",
+    Array [
+      "push",
+      "origin",
+      "master",
+      "--follow-tags",
+    ],
+    Object {
+      "cwd": "utils/automatic-release/lib,../../../",
+    },
+  ],
+]
+`;
+
+exports[`automatic-release process 2`] = `
+Array [
+  "tempNpm,node_modules,ottheme-colors,token.yml",
+  "tempNpm,node_modules,otkit-borders,token.yml",
+  "tempNpm,node_modules,otkit-breakpoints,token.yml",
+  "tempNpm,node_modules,otkit-colors,token.yml",
+  "tempNpm,node_modules,otkit-icons,token.yml",
+]
+`;
